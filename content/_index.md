@@ -20,6 +20,8 @@ links:
     url: https://github.com/entropicbloom
   - name: Scholar
     url: https://scholar.google.com/citations?user=xyr8NGIAAAAJ&hl=en&authuser=1
+  - name: alphaXiv
+    url: https://www.alphaxiv.org/@francesco-lassig
   - name: CV
     url: /uploads/resume.pdf
 
