@@ -1,6 +1,6 @@
 ---
-title: Tierwohl
-summary: A mobile web app that maps a photo of an animal-product package to its animal-welfare tier. Uses a vision LLM to read the visible labels, then looks them up against the Schweizer Tierschutz STS welfare database.
+title: Tierwohl-Check
+summary: A web app that rates animal products from Swiss supermarkets by animal welfare. Scan a barcode, photograph the pack or search by name to get a score from 0 to 100, mostly based on ratings by Schweizer Tierschutz STS. A vision LLM reads the photos.
 tags:
   - Side Projects
   - LLMs
@@ -10,9 +10,9 @@ categories:
 
 date: "2026-05-14T00:00:00Z"
 
-external_link: https://tierwohl.flaessig.com
+external_link: https://tierwohlcheck.ch
 
 image:
   caption: ''
-  fit: contain
+  focal_point: Top
 ---
